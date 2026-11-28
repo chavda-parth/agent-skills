@@ -4,10 +4,10 @@ A portable, agent-agnostic collection of coding and planning skills designed to 
 
 ## The Workflow Pipeline
 
-```mermaid
-flowchart LR
-  A["get-more-perspectives"] --> B["grill-to-spec"] --> C["breakdown-task"] --> D["visual-explainer"]
-```
+1. **Decide** — Use `get-more-perspectives` to weigh trade-offs and pick an approach.
+2. **Specify** — Use `grill-to-spec` to interrogate the plan and lock an Execution Spec.
+3. **Build** — Use `breakdown-task` to slice and implement the work in small, verifiable chunks.
+4. **Visualize** — Use `visual-explainer` to turn dense specs or plans into a scannable overview.
 
 | Skill | Purpose | When to Use |
 | :--- | :--- | :--- |
