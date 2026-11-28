@@ -1,0 +1,26 @@
+# OS / Finder
+.DS_Store
+Thumbs.db
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Python (visual-explainer/scripts/)
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Local test / generated outputs
+payload.json
+visual_overview.html
+visual_overview.md
+
+# Environment / secrets
+.env
+.env.*
